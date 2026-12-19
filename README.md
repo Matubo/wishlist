@@ -66,10 +66,15 @@ npm run og         # перегенерировать превью ссылки 
 
 ## Публикация
 
-1. Репозиторий должен быть **публичным**: на бесплатном тарифе GitHub Pages приватные не поддерживает.
-2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
-3. В `data/site.json` подставь свой `baseUrl` (`https://<username>.github.io/<repo>/`) — от него зависит превью ссылки.
-4. Push в `main`. Адрес сайта: `https://<username>.github.io/<repo>/`.
+Репозиторий `github.com/Matubo/wishlist` создан и публичный (на бесплатном тарифе Pages приватные не поддерживает).
+`baseUrl` в `data/site.json` уже указывает на `https://matubo.github.io/wishlist/`.
 
-Личных данных в репозитории нет и быть не должно: ни фамилии, ни адреса доставки, ни телефона.
+Порядок первого запуска:
+1. Войти в github.com в своём браузере (сессия нужна для добавления SSH-ключа и настройки Pages).
+2. Добавить публичный ключ `~/.ssh/id_ed25519.pub` в Settings → SSH and GPG keys.
+3. `git push -u origin main` (remote: `git@github.com:Matubo/wishlist.git`).
+4. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+5. Адрес сайта: `https://matubo.github.io/wishlist/`.
+
+Личных данных в репозитории нет и быть не должно: ни фамилии, ни адреса доставки, ни телефона, ни паролей и токенов.
 Страница закрыта от индексации (`noindex` + `robots.txt`), но публичный репозиторий виден всем, кто знает адрес.
