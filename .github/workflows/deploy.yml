@@ -27,8 +27,9 @@ jobs:
       # validate внутри build: битый JSON = failed run, деплой не выполняется,
       # на сайте остаётся прошлая рабочая версия
       - run: npm run build
-      # включает Pages в репозитории (право pages: write выше) — без этого шага
-      # deploy-pages на пустом репо падает с «Pages is not enabled»
+      # читает настройки Pages и печатает base_url; сам Pages не включает —
+      # `enablement` требует токен помимо GITHUB_TOKEN, поэтому источник один раз
+      # выбран в Settings → Pages (GitHub Actions) владельцем
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

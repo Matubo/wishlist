@@ -73,9 +73,10 @@ npm run og         # перегенерировать превью ссылки 
 1. Один раз добавить публичный ключ `~/.ssh/id_ed25519.pub` в Settings → SSH and GPG keys
    (github.com/settings/ssh/new) — из любой сессии github.com, из своего браузера тоже.
 2. `git push -u origin main` (remote: `git@github.com:Matubo/wishlist.git`).
-3. Pages руками включать не нужно: шаг `actions/configure-pages@v5` в
-   `.github/workflows/deploy.yml` сам ставит Source: GitHub Actions (ему хватает
-   объявленного права `pages: write`).
+3. Один раз включить Pages в интерфейсе: Settings → Pages → **Source: GitHub Actions**
+   (шаг `actions/configure-pages` в `.github/workflows/deploy.yml` читает эти настройки, но
+   включить Pages сам не может: его параметр `enablement` требует токен помимо `GITHUB_TOKEN`).
+   Без этого деплой падает с `Get Pages site failed … Not Found`.
 4. Адрес сайта: `https://matubo.github.io/wishlist/`. Сборка стартует в течение минуты
    после push, готово — через 1–2 минуты. Дальше сайт обновляется любым push в main либо
    кнопкой **Run workflow** на вкладке Actions.
