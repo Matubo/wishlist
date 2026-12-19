@@ -6,3 +6,5 @@ artifact.html
 check-*.png
 *.log
 .DS_Store
+research/
+.qwen/

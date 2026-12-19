@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Read(//Users/admin/Documents/**)",
-      "WebSearch"
-    ]
-  },
-  "$version": 4
-}
