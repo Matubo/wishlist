@@ -1,0 +1,46 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{BASE_URL}}">
+<meta property="og:image" content="{{BASE_URL}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<div class="wrap">
+  <header class="head">
+    <h1 class="head-title">{{TITLE}}</h1>
+    <p class="head-sub" id="head-sub">загрузка списка</p>
+  </header>
+
+  <div class="banner" id="banner" hidden></div>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Разделы вишлиста"></nav>
+
+  <div class="toolbar">
+    <label class="search">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input type="search" id="q" placeholder="поиск по списку" autocomplete="off" aria-label="Поиск по списку">
+    </label>
+    <label class="sort">
+      <span class="sort-label">сортировка</span>
+      <select id="sort" aria-label="Сортировка">
+        <option value="asc">сначала дешевле</option>
+        <option value="desc">сначала дороже</option>
+        <option value="file">как в списке</option>
+      </select>
+    </label>
+  </div>
+
+  <main id="content" aria-live="polite"></main>
+
+  <footer class="foot" id="foot"></footer>
+</div>
+<script src="app.js" defer></script>

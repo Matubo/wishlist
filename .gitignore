@@ -1,0 +1,8 @@
+node_modules/
+dist/
+standalone.html
+artifact.html
+.playwright-mcp/
+check-*.png
+*.log
+.DS_Store
